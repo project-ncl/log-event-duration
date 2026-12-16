@@ -11,6 +11,7 @@ jobs:
       uses: project-ncl/shared-github-actions/.github/workflows/maven-snapshot.yml@af62bc3c8181df77581ddf64859f9bba9129fcad # v0.0.28
       with:
         project_name: 'project-ncl/log-event-duration'
+        quarkus_jib_image: true
       secrets:
         SONATYPE_USERNAME: ${{ secrets.SONATYPE_USERNAME }}
         SONATYPE_PASSWORD: ${{ secrets.SONATYPE_PASSWORD }}
